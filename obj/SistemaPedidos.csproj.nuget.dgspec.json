@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\exec_entrega1\\SistemaPedidos\\SistemaPedidos.csproj": {}
+  },
+  "projects": {
+    "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\exec_entrega1\\SistemaPedidos\\SistemaPedidos.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\exec_entrega1\\SistemaPedidos\\SistemaPedidos.csproj",
+        "projectName": "SistemaPedidos",
+        "projectPath": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\exec_entrega1\\SistemaPedidos\\SistemaPedidos.csproj",
+        "packagesPath": "C:\\Users\\Basilio\\.nuget\\packages\\",
+        "outputPath": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\exec_entrega1\\SistemaPedidos\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Basilio\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[10.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

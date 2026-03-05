@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SistemaPedidos": {
+      "commandName": "Project",
+      "commandLineArgs": "--pagamento=cartao"
+    }
+  }
+}

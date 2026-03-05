@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "YYzYAJjKWvGsf9O6J/67twdd9LsnJWPvZJkPbKvuk4gJkL/qa3AoI3Cv0bFTgF65YT5itKypTYPbZsIzhVxrEQ==",
+  "success": true,
+  "projectFilePath": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\exec_entrega1\\SistemaPedidos\\SistemaPedidos.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Basilio\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.3\\microsoft.extensions.dependencyinjection.10.0.3.nupkg.sha512",
+    "C:\\Users\\Basilio\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.3\\microsoft.extensions.dependencyinjection.abstractions.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
