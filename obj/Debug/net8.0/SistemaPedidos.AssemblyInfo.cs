@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaPedidos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b01341a1b71181ba2c044e47e764f99739d0391d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaPedidos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaPedidos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -114,11 +114,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\exec_entrega1\\SistemaPedidos\\SistemaPedidos.csproj",
+      "projectUniqueName": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\poo2_projetoFInal\\SistemaPedidos.csproj",
       "projectName": "SistemaPedidos",
-      "projectPath": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\exec_entrega1\\SistemaPedidos\\SistemaPedidos.csproj",
+      "projectPath": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\poo2_projetoFInal\\SistemaPedidos.csproj",
       "packagesPath": "C:\\Users\\Basilio\\.nuget\\packages\\",
-      "outputPath": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\exec_entrega1\\SistemaPedidos\\obj\\",
+      "outputPath": "C:\\projetos\\cursoAda\\formarcaoContinuada\\poo2\\poo2_projetoFInal\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Basilio\\AppData\\Roaming\\NuGet\\NuGet.Config",
